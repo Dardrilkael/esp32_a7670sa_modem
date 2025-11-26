@@ -47,4 +47,4 @@ This project demonstrates how to use the **A7670SA GSM/IoT module** with an **ES
 1. Clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/<username>/esp32_iot_project.git
+git clone https://github.com/Dardrilkael/esp32_a7670sa_modem.git
